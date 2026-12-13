@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/sms"
+        android:icon="@drawable/wyslij"
+        android:title="Wyślij sms'a z koordynatami" />
+
+    <item
+        android:id="@+id/zapisz"
+        android:icon="@drawable/zapisz"
+        android:title="Zapisz koordynaty z mapy" />
+
+    <item
+        android:id="@+id/udostepnij"
+        android:icon="@drawable/udostepnij"
+        android:title="Udostępnij wyniki" />
+
+    <item
+        android:id="@+id/weather"
+        android:icon="@drawable/weather"
+        android:title="Weather" />
+
+</menu>
